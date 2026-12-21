@@ -59,4 +59,4 @@ The smoke test creates an isolated temporary repository and home directory. It e
 - `server/` — Vite plugins handling local repositories, code intelligence, terminal sessions, agent CLIs, skills, MCP, accounts and usage.
 - `scripts/` — native terminal preparation and smoke tests.
 
-UI components are adapted from beUI. Canvas UI theme and surface attribution are included in [LICENSE.canvas-ui.md](LICENSE.canvas-ui.md). The bundled Geist fonts retain their [license](src/assets/GEIST-LICENSE.txt).
+UI components are adapted from [beUI](https://beui.dev/) and stored in this repository under the [beUI MIT license](LICENSE.beui.txt). Canvas UI theme and surface attribution are included in [LICENSE.canvas-ui.md](LICENSE.canvas-ui.md). The bundled Geist fonts retain their [license](src/assets/GEIST-LICENSE.txt).
