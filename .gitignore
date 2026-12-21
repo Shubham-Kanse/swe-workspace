@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.vite/
+coverage/
+*.log
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+.swe-workspace/
+# Local upstream design reference; attribution remains in LICENSE.canvas-ui.md.
+/canvas-ui/

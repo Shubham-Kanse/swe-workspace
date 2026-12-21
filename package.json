@@ -1,0 +1,70 @@
+{
+  "name": "swe-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "npm run check && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "postinstall": "node scripts/prepare-pty.mjs",
+    "check": "tsc --noEmit && tsc -p tsconfig.server.json",
+    "start": "npm run preview",
+    "test": "node scripts/smoke-test.mjs",
+    "audit": "npm audit --audit-level=low",
+    "pretest": "npm run build"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.9.0",
+    "@codemirror/autocomplete": "6.20.4",
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/language-data": "^6.5.2",
+    "@codemirror/lint": "6.9.8",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.3",
+    "@floating-ui/dom": "^1.8.1",
+    "@hugeicons/core-free-icons": "^4.5.0",
+    "@hugeicons/react": "^1.1.11",
+    "@lezer/common": "1.5.7",
+    "@lezer/highlight": "^1.2.5",
+    "@lobehub/icons-static-svg": "^1.107.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@tanstack/react-virtual": "^3.15.3",
+    "@xterm/xterm": "6.0.0",
+    "border-beam": "^1.4.1",
+    "clsx": "^2.1.1",
+    "codemirror": "^6.0.2",
+    "lucide-react": "0.575.0",
+    "motion": "^15.0.3",
+    "node-pty": "1.1.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-markdown": "^10.1.0",
+    "rehype-raw": "^7.0.0",
+    "rehype-sanitize": "^6.0.0",
+    "remark-gfm": "^4.0.1",
+    "shiki": "^4.7.0",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5",
+    "thinking-orbs": "^0.3.2",
+    "ws": "8.23.4"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@types/ws": "8.18.2",
+    "@vitejs/plugin-react": "6.0.2",
+    "typescript": "6.0.3",
+    "vite": "8.4.5"
+  },
+  "allowScripts": {
+    "node-pty@1.1.0": true,
+    "fsevents@2.3.3": true
+  },
+  "engines": {
+    "node": ">=22.12.0",
+    "npm": ">=10"
+  }
+}
